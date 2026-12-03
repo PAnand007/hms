@@ -11,7 +11,7 @@ const Layout = ({ children }) => {
       </nav>
 
       {/* Main content area */}
-      <main className="flex-1 flex flex-col">
+      <main className="flex-1 flex  flex-col">
         {/* Header */}
         <header>
           <InstHeader />
