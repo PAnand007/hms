@@ -151,7 +151,7 @@ const HandleRevenue = () => {
 
 const Overview = () => {
   return (
-    <div className="overview_container w-auto text-black overflow-scroll cursor-default my-16">
+    <div className="overview_container w-auto text-black cursor-default my-16">
       <div className="relative bg-[#f6f8fb] rounded-xl p-4 z-10 mx-16">
         <h1 className="text-2xl font-bold">Overview</h1>
         <p className="text-lg">This is the overview page.</p>
